@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JEDI Corps</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #001122; color: #fff; }
+    .logo { max-width: 100%; height: auto; }
+    .countdown { font-size: 2em; color: #ffd700; }
+  </style>
+</head>
+<body>
+  <img src="https://t.co/7CWy5eqqQj" alt="AD ASTRA PER PACEM" class="logo">
+  <h1>AD ASTRA PER PACEM℠</h1>
+  <p>When Earth is secure, the Cosmos is ours.</p>
+  <div id="countdown" class="countdown"></div>
+  <p>JEDI Corps launches 11/11 — We remember, and we light the way ⚡️</p>
+  <script>
+    const target = new Date("2025-11-11T11:11:00");
+    setInterval(() => {
+      const diff = target - new Date();
+      const days = Math.floor(diff / 86400000);
+      const hrs = Math.floor((diff % 86400000) / 3600000);
+      const min = Math.floor((diff % 3600000) / 60000);
+      const sec = Math.floor((diff % 60000) / 1000);
+      document.getElementById("countdown").innerText = `${days}d ${hrs}h ${min}m ${sec}s`;
+    }, 1000);
+  </script>
+</body>
+</html>
